@@ -1,0 +1,162 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #F5F6FA;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pembungkus {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+
+.kartu-produk {
+    position: relative;
+    width: 260px;
+    background: #FFFFFF;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.10);
+}
+
+
+.kotak-gambar {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    background: #C2D3F4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ikon-produk {
+    font-size: 72px;
+}
+
+
+.label-diskon {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: #E63946;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 9px;
+    border-radius: 6px;
+}
+
+
+.label-baru {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: #3B5BDB;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 9px;
+    border-radius: 6px;
+}
+
+
+.badge-terjual {
+    position: absolute;
+    bottom: 10px;
+    left: 12px;
+    background-color: rgba(59, 91, 219, 0.88);
+    color: white;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+
+.info-produk {
+    padding: 16px;
+}
+
+.nama-produk {
+    font-size: 15px;
+    font-weight: 800;
+    color: #1A1A2E;
+    margin-bottom: 8px;
+}
+
+
+.baris-harga {
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.harga-diskon {
+    float: left;
+    color: #E63946;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.harga-asli {
+    float: left;
+    margin-left: 8px;
+    color: #AAAAAA;
+    font-size: 13px;
+    text-decoration: line-through;
+    padding-top: 2px;
+}
+
+
+.baris-rating {
+    overflow: hidden;
+    margin-bottom: 14px;
+}
+
+.bintang {
+    float: left;
+    color: #F59E0B;
+    font-size: 14px;
+}
+
+.jumlah-ulasan {
+    float: left;
+    margin-left: 6px;
+    color: #AAAAAA;
+    font-size: 12px;
+    padding-top: 1px;
+}
+
+
+.tombol-keranjang {
+    width: 100%;
+    background-color: #3B5BDB;
+    color: white;
+    border: none;
+    padding: 10px 0;
+    border-radius: 10px;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.tombol-keranjang:hover {
+    background-color: #2f4cb5;
+}
